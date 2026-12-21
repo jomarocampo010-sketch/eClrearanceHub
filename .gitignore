@@ -1,0 +1,38 @@
+# ---- Secrets: never commit these (R13). A real secret in Git history costs -10 points. ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Local runtime data (created by the scripts, not source code) ----
+data/*
+!data/.gitkeep
+drop_folder/*
+!drop_folder/.gitkeep
+archive/*
+!archive/.gitkeep
+logs/*
+!logs/.gitkeep
+rejected/
+reports/
+
+# ---- Generated initial passwords for students: hand them out, then delete the file ----
+credentials/
+
+# ---- Rater evaluation evidence: contains personal data (photos, signatures). Keep it out of Git. ----
+evaluation/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
